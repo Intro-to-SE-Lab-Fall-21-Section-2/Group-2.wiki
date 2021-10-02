@@ -1,0 +1,108 @@
+User Stories:
+
+the priority for a user story is based on a scale of 1 to 5, with 1 being the lowest priority and 5 being the highest priority.
+
+
+
+***
+
+# **Title:** Create Accounts
+
+**Priority:** 3 
+
+**As a:** _User_
+
+**I want to** _Create my Own Account_
+
+**So that I can** _Have an online identity with the program to send and receive emails from_
+
+_**Acceptance Criteria**_
+
+**Given** _The user wishes to create an account_
+
+**When** _the user runs the program_
+
+**Then** _they are prompted with the opportunity to create an account_
+
+
+***
+
+# **Title:** User Email Submission
+
+**Priority:** 5
+
+**As a** _User_
+
+**I want to** _Submit emails from my account_
+
+**So that I can** _communicate with others online_
+
+_**Acceptance Criteria**_
+
+**Given** _The user wishes to send electronic mail online_
+
+**When** _the user takes actions to compose an email and submit it_
+
+**Then** _an email is outputted from the computer to the target_
+
+***
+
+# **Title:** _Sending attachments_
+
+**Priority:** _2_
+
+**As a** _User_
+
+**I want to** _submit images along with my emails_
+
+**So that I can** _show cool pictures to other people_
+
+_**Acceptance Criteria**_
+
+**Given** _the user wishes to attach attachments to their emails_
+
+**When** _a link to an image is attached to the email_
+
+**Then** _the email is submitted with the image_
+
+***
+
+# **Title:** _User Login_
+
+**Priority:** _3_
+
+**As a** _User_
+
+**I want to** _secure my account behind a password_
+
+**So that I can** _protect my account_
+
+_**Acceptance Criteria**_
+
+**Given** _The user wishes to protect their email account_
+
+**When** _another user attempts to login to the email without the proper password_
+
+**Then** _the user is incapable of accessing the account_
+
+***
+
+# **Title:** _User Receive Emails_
+
+**Priority:** _4_
+
+**As a** _User_
+
+**I want to** _Be capable of receiving emails from other people_
+
+**So that I can** _communicate back and forth with other users_
+
+_**Acceptance Criteria**_
+
+**Given** _the user wishes to receive emails in their account_
+
+**When** _An outside source sends emails to the user_
+
+**Then** _the email is saved for the user to view_
+
+***
