@@ -106,3 +106,41 @@ _**Acceptance Criteria**_
 **Then** _the email is saved for the user to view_
 
 ***
+
+# **Title:** _User Sorts Emails_
+
+**Priority:** _3_
+
+**As a** _User_
+
+**I want to** _Sort my emails in certain filters_
+
+**So that I can** _Access certain emails in a certain way easily_
+
+_**Acceptance Criteria**_
+
+**Given** _the user wants to sort their emails_
+
+**When** _the format of sorting is provided_
+
+**Then** _the user's emails are displayed in that manor_
+
+***
+
+# **Title:** _User Forwards Emails_
+
+**Priority:** _2_
+
+**As a** _User_
+
+**I want to** _Forward emails sent to me_
+
+**So that I can** _Share emails I've received with other people_
+
+_**Acceptance Criteria**_
+
+**Given** _The user wishes to forward their own emails_
+
+**When** _the user selects an email they wish to forward and input a target to send to_
+
+**Then** _the email is forwarded to the targeted individual._
