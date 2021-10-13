@@ -9,3 +9,11 @@ Meeting minutes:
 9/15/21 - met 12:30 P.M. - 2:00 P.M. - debated on which languages to use in creating the email client, planned out what we would do going forward
 
 9/20/21 - 12:30 P.M. - 1:30 P.M. - updated each other on how our assignments were going, discussed future objectives, discussed progress and plan of action on current assignments. 
+
+9/27/21 - 12:30 P.M. - 1:45 P.M. - planned out the development of future functions for email client, discussed how the code would be implemented in the program
+
+10/4/21 - 12:30 P.M. - 2:00 P.M. discussed progress on development of GUI as well as issues concerning code implementation and design
+
+10/11/21 - 12:30 P.M. 1:45 P.M. - discuss duties for sprint 3, began planning out guideline for finalization of programs and development of GUI
+
+10/13/21 - 
