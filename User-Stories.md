@@ -24,6 +24,9 @@ _**Acceptance Criteria**_
 
 **Then** _they are prompted with the opportunity to create an account_
 
+**Acceptance Testing**
+
+**Success:** Upon opening the program the user is prompted with the ability to create an account and then login with account after successful creation.
 
 ***
 
@@ -35,16 +38,19 @@ _**Acceptance Criteria**_
 
 **I want to** _Submit emails from my account_
 
-**So that I can** _communicate with others online_
+**So that I can** _communicate with others_
 
 _**Acceptance Criteria**_
 
-**Given** _The user wishes to send electronic mail online_
+**Given** _The user wishes to send electronic mail_
 
 **When** _the user takes actions to compose an email and submit it_
 
 **Then** _an email is outputted from the computer to the target_
 
+**Acceptance Testing**
+
+**Success:** The user is able to compose an email and send it to another user
 ***
 
 # **Title:** _Sending attachments_
@@ -64,6 +70,11 @@ _**Acceptance Criteria**_
 **When** _a link to an image is attached to the email_
 
 **Then** _the email is submitted with the image_
+
+**Acceptance Testing**
+
+**Success:** The user is able to compose an email with an attachment and send it to another user who is then able to open and view received attachment.
+
 
 ***
 
@@ -85,6 +96,11 @@ _**Acceptance Criteria**_
 
 **Then** _the user is incapable of accessing the account_
 
+**Acceptance Testing**
+
+**Success:** The user is able to configure a unique user/password combination to protect their email account from unauthorized use. 
+
+
 ***
 
 # **Title:** _User Receive Emails_
@@ -104,6 +120,14 @@ _**Acceptance Criteria**_
 **When** _An outside source sends emails to the user_
 
 **Then** _the email is saved for the user to view_
+
+**Acceptance Testing**
+
+**Success:** The user is able to compose an email with an attachment and send send it to another user who is then able to open and view received attachment.
+**Acceptance Testing**
+
+**Success:** The user is able login to their account and view emails that have been sent to them from other users 
+
 
 ***
 
@@ -125,6 +149,10 @@ _**Acceptance Criteria**_
 
 **Then** _the user's emails are displayed in that manor_
 
+**Acceptance Testing**
+
+**Success:** The user is able to input another users name to find emails sent to or received from the inputted name 
+
 ***
 
 # **Title:** _User Forwards Emails_
@@ -144,3 +172,7 @@ _**Acceptance Criteria**_
 **When** _the user selects an email they wish to forward and input a target to send to_
 
 **Then** _the email is forwarded to the targeted individual._
+
+**Acceptance Testing**
+
+**Success:** The user is able to forward an existing email to another user
