@@ -17,3 +17,5 @@ Meeting minutes:
 10/11/21 - 12:30 P.M. 1:45 P.M. - discuss duties for sprint 3, began planning out guideline for finalization of programs and development of GUI
 
 10/13/21 - 12:45 P.M. - 1:30 P.M. - Discussed progress on work for the week and issues occurring within the program
+
+10/18/21 - 12:20 P.M. - 1:45 P.M. - discussed work done over the weekend, addressed the issues with the testing software, and assigned work for the rest of the sprint
